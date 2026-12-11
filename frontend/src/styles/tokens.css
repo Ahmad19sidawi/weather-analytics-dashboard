@@ -1,0 +1,97 @@
+/* =====================================================
+   WEATHERLAB — ARCTIC ICE DESIGN TOKENS
+   Single source of truth for colors, glass, radii,
+   shadows, spacing and motion timing.
+   Do not hardcode these values in components.
+===================================================== */
+
+:root {
+  /* ---------- Arctic Ice core palette ---------- */
+  --ice-bg-deep: #0b2a3d;        /* primary background */
+  --ice-bg-mid: #104e6f;         /* secondary background */
+  --ice-accent: #1e7ea0;         /* primary accent */
+  --ice-cyan: #4db6d6;           /* bright cyan, highlights */
+  --ice-light: #a9e4f7;          /* light ice blue, secondary text */
+  --ice-text: #e6f8ff;           /* primary text */
+
+  /* ---------- Derived neutrals (from the core palette) ---------- */
+  --ice-text-muted: rgba(169, 228, 247, 0.72);
+  --ice-text-faint: rgba(169, 228, 247, 0.48);
+  --ice-border: rgba(169, 228, 247, 0.16);
+  --ice-border-strong: rgba(77, 182, 214, 0.42);
+  --ice-hover: rgba(169, 228, 247, 0.08);
+
+  /* ---------- Semantic data colors (limited, for meaning only) ---------- */
+  --data-heat: #f6a45b;          /* temperature */
+  --data-heat-max: #ffc46b;      /* maximum temperature */
+  --data-rain: #4db6d6;          /* rainfall */
+  --data-humidity: #a9e4f7;      /* relative humidity */
+  --data-wind: #7fd8b0;          /* wind */
+  --data-good: #5ee0b0;          /* status: good */
+  --data-warn: #ffc46b;          /* status: moderate */
+  --data-bad: #ff7d7d;           /* status: unhealthy */
+
+  /* ---------- Glass surfaces ---------- */
+  --glass-fill: linear-gradient(
+    145deg,
+    rgba(169, 228, 247, 0.12),
+    rgba(169, 228, 247, 0.03)
+  );
+  --glass-base: rgba(11, 42, 61, 0.55);
+  --glass-border: rgba(169, 228, 247, 0.16);
+  --glass-border-hover: rgba(77, 182, 214, 0.42);
+  --glass-blur: blur(20px) saturate(160%);
+  --glass-inset: inset 0 1px 0 rgba(230, 248, 255, 0.12);
+
+  /* ---------- Glow ---------- */
+  --glow-cyan: 0 0 32px rgba(77, 182, 214, 0.22);
+  --glow-cyan-strong: 0 0 48px rgba(77, 182, 214, 0.38);
+
+  /* ---------- Shadows ---------- */
+  --shadow-sm: 0 6px 18px rgba(2, 12, 20, 0.22);
+  --shadow-md: 0 14px 36px rgba(2, 12, 20, 0.30);
+  --shadow-lg: 0 24px 60px rgba(2, 12, 20, 0.40);
+
+  /* ---------- Radii ---------- */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* ---------- Spacing scale ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* ---------- Typography ---------- */
+  --font-sans: "Inter", "Segoe UI", Tahoma, system-ui, sans-serif;
+  --text-xs: 11px;
+  --text-sm: 12px;
+  --text-base: 14px;
+  --text-lg: 18px;
+  --text-xl: 24px;
+  --text-2xl: 32px;
+
+  /* ---------- Motion ---------- */
+  --ease-out: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 0.18s;
+  --dur-base: 0.35s;
+  --dur-slow: 0.7s;
+  --stagger: 70ms;
+
+  /* ---------- Layout ---------- */
+  --sidebar-width: 255px;
+  --content-max: 1700px;
+
+  color: var(--ice-text);
+  background: var(--ice-bg-deep);
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
