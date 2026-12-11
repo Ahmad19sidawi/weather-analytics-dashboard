@@ -267,4 +267,7 @@ weather data for Amman, Jordan.
 *If you use or adapt this project, please retain clear attribution for
 external data providers and document any changes to the data or model
 pipeline.*
+## Dashboard Preview
+
+![Weather Analytics Dashboard](frontend/image.png)
 
